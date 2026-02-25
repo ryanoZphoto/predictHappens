@@ -1,2 +1,0 @@
-# predictHappens
-Production forecasting starter.
